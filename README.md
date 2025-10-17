@@ -1,5 +1,3 @@
-# second-try-of-github-doc
----
 title: Causal Heterogeneity using Summary Statistics [CHESS]
 author: Yadong Yang, Minxi Bai, Jiacheng Miao, Jin Liu, Qiongshi Lv and Xingjie Shi
 output:
